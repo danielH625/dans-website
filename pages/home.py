@@ -3,10 +3,14 @@ from st_social_media_links import SocialMediaIcons
 
 st.title("Home")
 
-st.write("Welcome to my portfolio! I'm going to be using this site to keep \
-        a list of all my certs, resume, tools, CTF write-ups, etc.")
-st.write("This site is consistently being updated and added to. In \
-        other words it's still under developement.")
+st.write(
+    "Welcome to my website! I'm going to be using this site to keep \
+        a list of all my certs, resume, tools, CTF write-ups, etc."
+)
+st.write(
+    "This site is consistently being updated and added to. In \
+        other words it's still under developement."
+)
 st.write("Feel free to check out my socials below.")
 
 
