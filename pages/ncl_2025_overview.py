@@ -21,13 +21,13 @@ st.divider()
 # -- INDIVIDUAL SCOUTING REPORT --
 st.subheader("Individual Game Scouting Report")
 st.write("**Click the button below:**")
-st.link_button("Individual Score Report",
-               "https://cyberskyline.com/report/85J2L02FKXJ0")
+st.link_button(
+    "Individual Score Report", "https://cyberskyline.com/report/85J2L02FKXJ0"
+)
 
 # -- TEAM SCOUTING REPORT --
 st.subheader("**Team Game Scouting Report**")
 st.write("Click the button below:")
-st.link_button("Team Score Report",
-               "https://cyberskyline.com/report/7KEUFMEGFHPK")
+st.link_button("Team Score Report", "https://cyberskyline.com/report/7KEUFMEGFHPK")
 
 st.divider()
