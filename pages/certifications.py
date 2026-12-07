@@ -38,6 +38,10 @@ gmon_html = """
 <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="a654c171-9046-4aae-b3c6-9f995aacc1bb" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
 """
 
+gbfa_html = """
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="ffe3fcf9-3b74-4930-9be3-45fe5f537dbf" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+"""
+
 advisory_html = """
 <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="b219444d-2a56-4a51-8e39-bbb621cf9dcb" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
 """
@@ -69,6 +73,10 @@ with sans_col1:
     st.subheader("GIAC Certified Forensic Examiner (GCFE)")
     st.write("Credly badge link below:")
     components.html(gcfe_html, height=250)
+
+    st.subheader("GIAC Battlefield Forensics and Acquisition (GBFA)")
+    st.write("Credly badge link below:")
+    components.html(gbfa_html, height=250)
 
 with sans_col2:
     st.subheader("GIAC Foundational Cybersecurity Technologies (GFACT)")
